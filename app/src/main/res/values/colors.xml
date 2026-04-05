@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mn_background_start">#F3FBFF</color>
+    <color name="mn_background_end">#FFF5EC</color>
+    <color name="mn_surface">#FFFFFFFF</color>
+    <color name="mn_surface_soft">#F6FAFF</color>
+    <color name="mn_stroke">#D6E6F2</color>
+    <color name="mn_primary">#006D77</color>
+    <color name="mn_primary_dark">#005660</color>
+    <color name="mn_secondary">#FF8A65</color>
+    <color name="mn_text_primary">#102A43</color>
+    <color name="mn_text_secondary">#486581</color>
+    <color name="mn_hint">#829AB1</color>
+</resources>

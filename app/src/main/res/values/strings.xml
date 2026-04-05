@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Media Notes App</string>
+    <string name="dashboard_title">Capture Moments, Save Ideas</string>
+    <string name="dashboard_subtitle">Create rich notes with images and quick reminders.</string>
+    <string name="note_title_hint">Note Title</string>
+    <string name="note_description_hint">Note Description</string>
+    <string name="capture_image">Capture Image</string>
+    <string name="select_image">Select Image from Gallery</string>
+    <string name="save_note">Save Note</string>
+    <string name="view_notes">View Notes</string>
+    <string name="your_notes_title">Your Notes</string>
+    <string name="your_notes_subtitle">Hold any note to delete it instantly.</string>
+    <string name="reminder_status_on">Reminder: ON</string>
+    <string name="reminder_status_off">Reminder: OFF</string>
+    <string name="notes">Notes</string>
+</resources>

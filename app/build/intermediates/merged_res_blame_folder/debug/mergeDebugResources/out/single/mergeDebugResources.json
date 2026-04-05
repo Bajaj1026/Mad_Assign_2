@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "C:\\Users\\sahil\\.gradle\\daemon\\9.0-milestone-1\\com.example.medianotesapp-debug-38:\\drawable_bg_screen_gradient.xml.flat",
+        "source": "C:\\Users\\sahil\\.gradle\\daemon\\9.0-milestone-1\\com.example.medianotesapp-main-40:\\drawable\\bg_screen_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\sahil\\.gradle\\daemon\\9.0-milestone-1\\com.example.medianotesapp-debug-38:\\drawable_bg_header_glow.xml.flat",
+        "source": "C:\\Users\\sahil\\.gradle\\daemon\\9.0-milestone-1\\com.example.medianotesapp-main-40:\\drawable\\bg_header_glow.xml"
+    },
+    {
+        "merged": "C:\\Users\\sahil\\.gradle\\daemon\\9.0-milestone-1\\com.example.medianotesapp-debug-38:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\sahil\\.gradle\\daemon\\9.0-milestone-1\\com.example.medianotesapp-main-40:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "com.example.medianotesapp-debug-38:/layout_note_item.xml.flat",
+        "source": "com.example.medianotesapp-main-40:/layout/note_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\sahil\\.gradle\\daemon\\9.0-milestone-1\\com.example.medianotesapp-debug-38:\\drawable_bg_image_placeholder.xml.flat",
+        "source": "C:\\Users\\sahil\\.gradle\\daemon\\9.0-milestone-1\\com.example.medianotesapp-main-40:\\drawable\\bg_image_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\sahil\\.gradle\\daemon\\9.0-milestone-1\\com.example.medianotesapp-debug-38:\\layout_note_item.xml.flat",
+        "source": "C:\\Users\\sahil\\.gradle\\daemon\\9.0-milestone-1\\com.example.medianotesapp-main-40:\\layout\\note_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\sahil\\.gradle\\daemon\\9.0-milestone-1\\com.example.medianotesapp-debug-38:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\sahil\\.gradle\\daemon\\9.0-milestone-1\\com.example.medianotesapp-main-40:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\sahil\\.gradle\\daemon\\9.0-milestone-1\\com.example.medianotesapp-debug-38:\\layout_activity_view_notes.xml.flat",
+        "source": "C:\\Users\\sahil\\.gradle\\daemon\\9.0-milestone-1\\com.example.medianotesapp-main-40:\\layout\\activity_view_notes.xml"
+    }
+]
